@@ -1,4 +1,4 @@
-<h1 align="center">Matteo Carbone</h1>
+>
 
 <p align="center"><strong>Local AI · Developer tooling · Game compatibility</strong></p>
 <p align="center">📍 Rome, Italy</p>
